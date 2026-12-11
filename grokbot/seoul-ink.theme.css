@@ -99,3 +99,19 @@ html .sand-chat pre {
   color: var(--seoul-text) !important;
   box-shadow: inset 0 0 0 1px var(--seoul-border) !important;
 }
+
+/* Black bot ink is light-dark(#000000, #FFFFFF). On the dark sidebar that black mark disappears. Tile only that avatar. */
+html .sand-agents-sidebar .sand-grok-bot-mark[style*="light-dark(#000000, #FFFFFF)"],
+html .sand-agents-sidebar .sand-grok-bot-mark[style*="light-dark(#000000,#FFFFFF)"],
+html .sand-agents-sidebar .sand-grok-bot-mark[style*="light-dark(#000000, #ffffff)"],
+html .sand-agents-sidebar .sand-grok-bot-mark[style*="--grok-bot-ink: #000000"],
+html .sand-agents-sidebar .sand-grok-bot-mark[style*="--grok-bot-ink:#000000"],
+html .sand-agents-sidebar .sand-grok-bot-mark[style*="--grok-bot-ink: #000"],
+html .sand-agents-sidebar .sand-grok-bot-mark[style*="--grok-bot-ink: black"],
+html .sand-agents-sidebar .sand-grok-bot-mark[style*="--grok-bot-ink: #111"],
+html .sand-agents-sidebar .sand-grok-bot-mark[style*="--grok-bot-ink: #0a0a0a"],
+html .sand-agents-sidebar .sand-grok-bot-mark[style*="--grok-bot-ink: #1a1a1a"] {
+  background: var(--seoul-text);
+  border-radius: 999px;
+  box-shadow: 0 0 0 1.5px var(--seoul-text);
+}
