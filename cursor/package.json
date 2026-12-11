@@ -1,0 +1,29 @@
+{
+  "name": "seoul-theme",
+  "displayName": "Seoul",
+  "description": "Seoul Ink and Seoul Paper. A Tokyo Night sibling with a small cinnabar mark. Dark is the default.",
+  "version": "1.0.0",
+  "publisher": "local",
+  "license": "UNLICENSED",
+  "private": true,
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Seoul Ink",
+        "uiTheme": "vs-dark",
+        "path": "./themes/seoul-ink-color-theme.json"
+      },
+      {
+        "label": "Seoul Paper",
+        "uiTheme": "vs",
+        "path": "./themes/seoul-paper-color-theme.json"
+      }
+    ]
+  }
+}
