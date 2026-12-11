@@ -1,0 +1,101 @@
+/**
+ * @name Seoul Ink
+ * @description Blue-black sibling of Tokyo Night, with a small cinnabar mark. Use with Appearance set to Dark.
+ * @author Seoul Theme
+ * @version 1.0.0
+ */
+
+:root:root {
+  color-scheme: dark;
+  --seoul-text: #cdd4fa;
+  --seoul-muted: #b4bce4;
+  --seoul-chrome: #16182a;
+  --seoul-sidebar: #12141e;
+  --seoul-pane: #1b1e34;
+  --seoul-accent: #8eb4ff;
+  --seoul-accent-fill: #3a56a8;
+  --seoul-on-fill: #ffffff;
+  --seoul-border: #515a86;
+  --seoul-card: #1b1e34;
+  --seoul-green: #aad474;
+  --seoul-mark: #e88978;
+  --cursor-base: #cdd4fa !important;
+  --sand-text-primary: #cdd4fa !important;
+  --sand-icon-primary: #cdd4fa !important;
+  --sand-text-secondary: #b4bce4 !important;
+  --sand-text-tertiary: #b4bce4 !important;
+  --cursor-text-secondary: #b4bce4 !important;
+  --cursor-chrome: #16182a !important;
+  --cursor-bg-chrome: #16182a !important;
+  --sand-bg-primary: #16182a !important;
+  --sand-bg-chrome: #16182a !important;
+  --cursor-sidebar: #12141e !important;
+  --cursor-bg-sidebar: #12141e !important;
+  --cursor-pane: #1b1e34 !important;
+  --cursor-elevated: #1b1e34 !important;
+  --cursor-bg-elevated: #1b1e34 !important;
+  --sand-bg-elevated: #1b1e34 !important;
+  --cursor-accent: #8eb4ff !important;
+  --sand-text-accent-primary: #8eb4ff !important;
+  --cursor-accent-fill: #3a56a8 !important;
+  --sand-bg-accent-primary: #3a56a8 !important;
+  --cursor-stroke-primary: #515a86 !important;
+  --border-secondary: #515a86 !important;
+  --sand-bg-secondary: color-mix(in srgb, var(--seoul-text) 8%, transparent) !important;
+}
+
+html .sand-shell {
+  background-color: var(--seoul-chrome) !important;
+  background-image: none !important;
+  color: var(--seoul-text) !important;
+}
+
+html .sand-agents-sidebar {
+  background: var(--seoul-sidebar) !important;
+  background-image: none !important;
+  color: var(--seoul-text) !important;
+  box-shadow: inset -1px 0 0 var(--seoul-border) !important;
+}
+
+html .sand-chat,
+html .sand-chat-stage {
+  background: transparent !important;
+  color: var(--seoul-text) !important;
+}
+
+html .sand-prompt-shell,
+html .sand-kit-message-input-frame {
+  background: var(--seoul-pane) !important;
+  color: var(--seoul-text) !important;
+  box-shadow: inset 0 0 0 1px var(--seoul-border) !important;
+}
+
+html .sand-message,
+html .sand-message-prose,
+html .sand-message p {
+  color: var(--seoul-text) !important;
+}
+
+html .sand-message {
+  background: var(--seoul-card) !important;
+  background-image: none !important;
+}
+
+html .sand-agent-item {
+  color: var(--seoul-text) !important;
+}
+
+html .sand-file-card,
+html .sand-file-card-wrap,
+html .sand-message-card {
+  color: var(--seoul-text) !important;
+  background: var(--seoul-card) !important;
+  background-image: none !important;
+  box-shadow: inset 0 0 0 1px var(--seoul-border) !important;
+}
+
+html .sand-chat pre {
+  background: var(--seoul-chrome) !important;
+  color: var(--seoul-text) !important;
+  box-shadow: inset 0 0 0 1px var(--seoul-border) !important;
+}
